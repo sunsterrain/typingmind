@@ -1,1 +1,0 @@
-This app is app is designed to be reverse engineered back into it's original code as an educational endavour. Feel free to use AI and whatever tools and try to convert this app back into it's original code!!
